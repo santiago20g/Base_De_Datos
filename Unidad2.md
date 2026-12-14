@@ -60,7 +60,7 @@ El esquema implementa 16 tablas normalizadas en tercera forma normal (3FN), gara
 #### 🖥️ Evidencia (Diagrama Relacional):
 <img width="2392" height="1224" alt="Sistema de Gestión de Deportivos Intercarreras" src="https://github.com/user-attachments/assets/6731ab46-f29e-4243-b6a8-ebbb32a53c4d" />
 
-#### [Link de Drive](Diagrama Relacional)
+#### [[Link de Drive](https://drive.google.com/drive/folders/1-iAjq-lVPHXLwoKlEcz6bIK88hD-dkFs?usp=sharing)](Diagrama Relacional)
 
 
 ---
@@ -210,7 +210,7 @@ DELIMITER ;
 
 ---
 
-### 🟢 4. API Web :
+### 🟢 4. API Web:
 💡 **Descripción:**
 
 Se desarrolló el proyecto `web_competencias_deportivas` en Django 5.2 dentro de un entorno virtual aislado (`virtual_competencias`), conectándose a MySQL mediante el usuario restringido `user_competencias`. Todas las consultas SQL en la capa de vistas utilizan marcadores de posición parametrizados (`%s`) para neutralizar ataques de inyección SQL (*SQL Injection*).
