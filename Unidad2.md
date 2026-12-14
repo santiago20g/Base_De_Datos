@@ -85,6 +85,7 @@ FLUSH PRIVILEGES;
 ```
 
 #### 🖥️ Evidencia (User):
+<img width="1127" height="178" alt="image" src="https://github.com/user-attachments/assets/68cc7667-e06e-41f3-8af4-0350d0bcd76d" />
 
 
 ---
@@ -146,6 +147,7 @@ JOIN encuentro enc ON s.id_encuentro = enc.id_encuentro;
 ```
 
 #### 🖥️ Evidencia (Views):
+<img width="868" height="225" alt="image" src="https://github.com/user-attachments/assets/94b6e412-8d16-416b-bcb8-005e80ef0ad3" />
 
 
 ---
