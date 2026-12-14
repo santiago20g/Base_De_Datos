@@ -87,6 +87,8 @@ FLUSH PRIVILEGES;
 #### 🖥️ Evidencia (User):
 <img width="1127" height="178" alt="image" src="https://github.com/user-attachments/assets/68cc7667-e06e-41f3-8af4-0350d0bcd76d" />
 
+#### [[Link Diagrama Relacional](https://drive.google.com/drive/folders/1lGAAvuJW-NJAvgIowEYrDF598MxONRO3?usp=sharing)]
+
 
 ---
 
@@ -149,6 +151,8 @@ JOIN encuentro enc ON s.id_encuentro = enc.id_encuentro;
 #### 🖥️ Evidencia (Views):
 <img width="868" height="225" alt="image" src="https://github.com/user-attachments/assets/94b6e412-8d16-416b-bcb8-005e80ef0ad3" />
 
+#### [[Link Diagrama Relacional](https://drive.google.com/drive/folders/1bJqq3sCvHSUsnPQF9mjqX04zSUsOGnyJ?usp=sharing)]
+
 
 ---
 
@@ -209,6 +213,8 @@ DELIMITER ;
 
 #### 🖥️ Evidencia (Triggers):
 <img width="1074" height="1227" alt="image" src="https://github.com/user-attachments/assets/4192853f-cd0f-4b18-b20a-d19a612b1fca" />
+
+#### [[Link Diagrama Relacional](https://drive.google.com/drive/folders/1zVrQytTRrlAFmjCAlF1AYoUQD4jqaF7z?usp=sharing)]
 
 
 ---
@@ -317,6 +323,8 @@ def api_inscribir_nomina(request):
 <img width="1078" height="1628" alt="image" src="https://github.com/user-attachments/assets/9c28c8ef-cc3f-4517-87e6-831f3e578d5c" />
 <img width="1079" height="1678" alt="image" src="https://github.com/user-attachments/assets/e53b7a5e-9ea7-4e9b-b22c-b6eaf45374fa" />
 
+#### [[Link Diagrama Relacional](https://drive.google.com/drive/folders/1gRvWkK0JUG3Kq8g4AilXB0TGXj5tB-lU?usp=sharing)]
+
 
 ---
 
@@ -326,9 +334,10 @@ def api_inscribir_nomina(request):
 La interfaz web (`gestion/templates/gestion/index.html`) consume la API mediante peticiones asíncronas (`fetch` con token CSRF) para renderizar dinámicamente las tres vistas SQL y probar el comportamiento de los disparadores ante operaciones reales.
 
 #### 🖥️ Evidencia (Front Web):
+<img width="1079" height="1917" alt="image" src="https://github.com/user-attachments/assets/16f3e282-d678-47f4-b624-c251de50cf64" />
 
+#### [[Link Diagrama Relacional](https://drive.google.com/drive/folders/1wOxqaHPJJ2lVNlXhTQO0z1FklgN-anGS?usp=sharing)]
 
-#### [Link de Drive](ENLACE_DE_TU_CARPETA_DRIVE)
 
 ---
 
