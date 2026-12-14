@@ -208,6 +208,7 @@ DELIMITER ;
 ```
 
 #### 🖥️ Evidencia (Triggers):
+<img width="1074" height="1227" alt="image" src="https://github.com/user-attachments/assets/4192853f-cd0f-4b18-b20a-d19a612b1fca" />
 
 
 ---
@@ -313,6 +314,9 @@ def api_inscribir_nomina(request):
 ```
 
 #### 🖥️ Evidencia (API Web):
+<img width="1078" height="1628" alt="image" src="https://github.com/user-attachments/assets/9c28c8ef-cc3f-4517-87e6-831f3e578d5c" />
+<img width="1079" height="1678" alt="image" src="https://github.com/user-attachments/assets/e53b7a5e-9ea7-4e9b-b22c-b6eaf45374fa" />
+
 
 ---
 
