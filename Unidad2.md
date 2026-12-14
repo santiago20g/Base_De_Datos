@@ -60,7 +60,7 @@ El esquema implementa 16 tablas normalizadas en tercera forma normal (3FN), gara
 #### 🖥️ Evidencia (Diagrama Relacional):
 <img width="2392" height="1224" alt="Sistema de Gestión de Deportivos Intercarreras" src="https://github.com/user-attachments/assets/6731ab46-f29e-4243-b6a8-ebbb32a53c4d" />
 
-#### [Link Diagrama Relacional(https://drive.google.com/drive/folders/1-iAjq-lVPHXLwoKlEcz6bIK88hD-dkFs?usp=sharing)]
+#### [[Link Diagrama Relacional](https://drive.google.com/drive/folders/1-iAjq-lVPHXLwoKlEcz6bIK88hD-dkFs?usp=sharing)]
 
 
 ---
