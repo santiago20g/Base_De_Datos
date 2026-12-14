@@ -58,11 +58,11 @@ El esquema implementa 16 tablas normalizadas en tercera forma normal (3FN), gara
 🔹 `Pago_Inscripcion (id_pago, id_equipo, id_inscripcion, monto, fecha_pago, comprobante)`
 
 #### 🖥️ Evidencia (Diagrama Relacional):
-<!-- Pega aquí tu captura de pantalla del Modelo Relacional -->
+
 
 ---
 
-### 🟢 1. User (`user_competencias@localhost`):
+### 🟢 1. User:
 💡 **Descripción:**
 
 Para evitar exponer las credenciales de administrador (`root`) en la aplicación web y evitar riesgos de seguridad, se creó el usuario exclusivo `user_competencias@localhost` con permisos estrictamente limitados a manipulación de datos (`SELECT`, `INSERT`, `UPDATE`, `DELETE`) sobre la base de datos del proyecto, sin privilegios estructurales (`DROP`, `ALTER`, `GRANT`).
@@ -81,12 +81,12 @@ TO 'user_competencias'@'localhost';
 FLUSH PRIVILEGES;
 ```
 
-#### 🖥️ Base de Datos:
-<!-- Pega aquí tu captura de pantalla de la verificación del User en MySQL -->
+#### 🖥️ Evidencia (User):
+
 
 ---
 
-### 🔵 2. Views (Vistas en MySQL):
+### 🔵 2. Views:
 💡 **Descripción:**
 
 Se implementaron 3 vistas que encapsulan consultas multitabla (`JOIN` y funciones de agregación) para alimentar directamente los reportes de la API web:
@@ -142,12 +142,12 @@ JOIN carrera c ON e.id_carrera = c.id_carrera
 JOIN encuentro enc ON s.id_encuentro = enc.id_encuentro;
 ```
 
-#### 🖥️ Base de Datos:
-<!-- Pega aquí tu captura de pantalla de SHOW FULL TABLES WHERE Table_type = 'VIEW' -->
+#### 🖥️ Evidencia (Views):
+
 
 ---
 
-### 🟡 3. Triggers (Disparadores en MySQL):
+### 🟡 3. Triggers:
 💡 **Descripción:**
 
 Se hicieron 2 disparadores `BEFORE INSERT` para automatizar el reglamento disciplinario y proteger la integridad de las inscripciones:
@@ -202,12 +202,12 @@ END //
 DELIMITER ;
 ```
 
-#### 🖥️ Base de Datos:
-<!-- Pega aquí tu captura de pantalla de SHOW TRIGGERS -->
+#### 🖥️ Evidencia (Triggers):
+
 
 ---
 
-### 🟢 4. API Web (Django):
+### 🟢 4. API Web :
 💡 **Descripción:**
 
 Se desarrolló el proyecto `web_competencias_deportivas` en Django 5.2 dentro de un entorno virtual aislado (`virtual_competencias`), conectándose a MySQL mediante el usuario restringido `user_competencias`. Todas las consultas SQL en la capa de vistas utilizan marcadores de posición parametrizados (`%s`) para neutralizar ataques de inyección SQL (*SQL Injection*).
@@ -307,18 +307,17 @@ def api_inscribir_nomina(request):
         return JsonResponse({'ok': False, 'error': str(e)}, status=400)
 ```
 
-#### 🖥️ API Web (JSON):
-<!-- Pega aquí tu captura de pantalla de la respuesta JSON en http://127.0.0.1:8000/api/datos/ -->
+#### 🖥️ Evidencia (API Web):
 
 ---
 
-### 🔵 5. Front Web (Interfaz Gráfica):
+### 🔵 5. Front Web:
 💡 **Descripción:**
 
 La interfaz web (`gestion/templates/gestion/index.html`) consume la API mediante peticiones asíncronas (`fetch` con token CSRF) para renderizar dinámicamente las tres vistas SQL y probar el comportamiento de los disparadores ante operaciones reales.
 
-#### 🖥️ Front Web:
-<!-- Pega aquí tu captura de pantalla de la interfaz web en http://127.0.0.1:8000/ -->
+#### 🖥️ Evidencia (Front Web):
+
 
 #### [Link de Drive](ENLACE_DE_TU_CARPETA_DRIVE)
 
